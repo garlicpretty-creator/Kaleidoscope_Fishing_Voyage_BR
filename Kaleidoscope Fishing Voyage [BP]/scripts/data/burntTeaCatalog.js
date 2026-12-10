@@ -22,6 +22,7 @@ export const OTC_FOODS = [
   ["kaleidoscope_fishing:echo_ray_pot",10,"回音魟魚煲",0],
   ["kaleidoscope_fishing:fish_and_chips",9,"炸魚薯條",0],
   ["kaleidoscope_fishing:fish_ball_soup",7,"魚丸湯",0],
+  ["kaleidoscope_fishing:fish_offal_soup",7,"魚雜湯",0],
   ["kaleidoscope_fishing:fish_scale_jelly",5,"魚鱗凍",0],
   ["kaleidoscope_fishing:flying_fish_ichiyaboshi",7,"烤飛魚一夜干",0],
   ["kaleidoscope_fishing:flying_fish_roe_temaki",6,"飛魚卵手卷",0],

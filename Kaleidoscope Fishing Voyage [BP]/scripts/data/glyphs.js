@@ -418,6 +418,7 @@ export const G = {
   "kaleidoscope_harvest:sesame_oil": "\uE3A9",
   "kaleidoscope_harvest:peanut": "\uE3AA",
   "kaleidoscope_harvest:daikon_slices": "\uE3AB",
+  "kaleidoscope_fishing:fish_offal_soup": "\uE3AC",
 };
 /** Glyphs that are still drawn placeholders, waiting for art. */
 export const PLACEHOLDERS = [];

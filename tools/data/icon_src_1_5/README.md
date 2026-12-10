@@ -18,3 +18,5 @@ Not here, or not final:
   Marlin had no clear bill or sail, the first Star Sand read as gold nuggets.
 - `chutoro.png`, `otoro.png`, `bonito_sashimi.png` all came out as the same red block: the finished icons recolour
   them (medium pink with fat lines, pale pink marbled, dark red with a silver skin edge) so the three tell apart.
+
+- 2026-12-10: `fish_offal_soup.png` (Fish Offal Soup), Retro Diffusion, one picked out of six.

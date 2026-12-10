@@ -14,5 +14,11 @@
   "kind": "calcium",
   "units": 1,
   "needs": "feed_1_1"
+ },
+ {
+  "item": "kaleidoscope_fishing:fish_scales",
+  "kind": "calcium",
+  "units": 1,
+  "needs": "feed_1_1"
  }
 ]
