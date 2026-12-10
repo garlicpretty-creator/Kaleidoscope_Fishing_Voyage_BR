@@ -2060,5 +2060,26 @@
         1
       ]
     ]
+  },
+  {
+    "id": "kaleidoscope_fishing:fish_offal_soup",
+    "nameKey": "kaleidoscope_fishing.name.fish_offal_soup",
+    "icon": "textures/items/kfv_fish_offal_soup",
+    "method": "stockpot",
+    "count": 1,
+    "ingredients": [
+      [
+        "kaleidoscope_fishing.name.fish_offal",
+        2
+      ],
+      [
+        "kaleidoscope_fishing.name.fish_roe",
+        1
+      ],
+      [
+        "kaleidoscope_fishing.ing.kaleidoscope_cookery.red_chili",
+        1
+      ]
+    ]
   }
 ]

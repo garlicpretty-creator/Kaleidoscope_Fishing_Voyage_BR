@@ -2914,17 +2914,42 @@
    ],
    "mechanicsByLocale": {
     "en_US": [
-     "From the Fish Cleaning Board. Simmer 3 in the Stockpot to make Fish Scale Jelly."
+     "From the Fish Cleaning Board. Simmer 3 in the Stockpot to make Fish Scale Jelly. Three make Bone Meal; four boil down to fish glue, a Slimeball. It also goes in a composter, and Kaleidoscope Ranching takes it as a calcium feed."
     ],
     "zh_TW": [
-     "魚案板去鱗得到。3 份放進湯鍋熬成魚鱗凍。"
+     "魚案板去鱗得到。3 份放進湯鍋熬成魚鱗凍。3 份可以做成骨粉；4 份熬成魚鱗膠，就是史萊姆球。也能丟進堆肥桶；森羅物語：樂牧把它當補鈣飼料。"
     ],
     "zh_CN": [
-     "鱼案板去鳞得到。3 份放进汤锅熬成鱼鳞冻。"
+     "鱼案板去鳞得到。3 份放进汤锅熬成鱼鳞冻。3 份可以做成骨粉；4 份熬成鱼鳞胶，就是粘液球。也能丢进堆肥桶；森罗物语：乐牧把它当补钙饲料。"
     ]
    },
    "mechanics": [
-    "From the Fish Cleaning Board. Simmer 3 in the Stockpot to make Fish Scale Jelly."
+    "From the Fish Cleaning Board. Simmer 3 in the Stockpot to make Fish Scale Jelly. Three make Bone Meal; four boil down to fish glue, a Slimeball. It also goes in a composter, and Kaleidoscope Ranching takes it as a calcium feed."
+   ],
+   "recipes": [
+    {
+     "method": "Crafting Table",
+     "ingredients": [
+      "kaleidoscope_fishing:fish_scales",
+      "kaleidoscope_fishing:fish_scales",
+      "kaleidoscope_fishing:fish_scales"
+     ],
+     "count": 1,
+     "time": 0,
+     "result": "minecraft:bone_meal"
+    },
+    {
+     "method": "Crafting Table",
+     "ingredients": [
+      "kaleidoscope_fishing:fish_scales",
+      "kaleidoscope_fishing:fish_scales",
+      "kaleidoscope_fishing:fish_scales",
+      "kaleidoscope_fishing:fish_scales"
+     ],
+     "count": 1,
+     "time": 0,
+     "result": "minecraft:slime_ball"
+    }
    ]
   },
   {
@@ -2937,17 +2962,31 @@
    "icon": "textures/items/kfv_fish_offal",
    "mechanicsByLocale": {
     "en_US": [
-     "From the Fish Cleaning Board. Good bait: keep it in your inventory while fishing, or put it in a Shrimp Trap."
+     "From the Fish Cleaning Board. Good bait: keep it in your inventory while fishing, or put it in a Shrimp Trap; pond feed (1 meal). Dry one in a furnace, smoker or campfire for Fish Meal; two make Fish Offal Soup in the Stockpot; it also goes in a composter."
     ],
     "zh_TW": [
-     "魚案板剖腹得到。很好的餌：釣魚時放在背包，或放進蝦籠。"
+     "魚案板剖腹得到。很好的餌：釣魚時放在背包，或放進蝦籠；也是魚池飼料（1 餐）。放進熔爐、煙燻爐或營火烘乾成魚粉；兩份可以在湯鍋煮魚雜湯；也能丟進堆肥桶。"
     ],
     "zh_CN": [
-     "鱼案板剖腹得到。很好的饵：钓鱼时放在背包，或放进虾笼。"
+     "鱼案板剖腹得到。很好的饵：钓鱼时放在背包，或放进虾笼；也是鱼池饲料（1 餐）。放进熔炉、烟熏炉或营火烘干成鱼粉；两份可以在汤锅煮鱼杂汤；也能丢进堆肥桶。"
     ]
    },
    "mechanics": [
-    "From the Fish Cleaning Board. Good bait: keep it in your inventory while fishing, or put it in a Shrimp Trap."
+    "From the Fish Cleaning Board. Good bait: keep it in your inventory while fishing, or put it in a Shrimp Trap; pond feed (1 meal). Dry one in a furnace, smoker or campfire for Fish Meal; two make Fish Offal Soup in the Stockpot; it also goes in a composter."
+   ],
+   "usedBy": [
+    "kaleidoscope_fishing:fish_offal_soup"
+   ],
+   "recipes": [
+    {
+     "method": "Furnace",
+     "ingredients": [
+      "kaleidoscope_fishing:fish_offal"
+     ],
+     "count": 1,
+     "time": 0,
+     "result": "kaleidoscope_fishing:fish_meal"
+    }
    ]
   },
   {
@@ -2991,7 +3030,8 @@
    "usedBy": [
     "kaleidoscope_fishing:roe_don",
     "kaleidoscope_fishing:temaki_stand",
-    "kaleidoscope_fishing:sushi_platter"
+    "kaleidoscope_fishing:sushi_platter",
+    "kaleidoscope_fishing:fish_offal_soup"
    ],
    "mechanicsByLocale": {
     "en_US": [
@@ -9651,6 +9691,48 @@
    "mechanics": [
     "Use a stack of one kind of catch on it to lay the whole stack down (up to 64; more of the same can follow). Then lay a knife on it (Fishing Knife or any Cookery kitchen knife): it works through the fish on its own, one a second, scaling, gutting and filleting each as the Fish Cleaning Board does, and wears the knife the same. What it cuts drops into a chest or barrel right below it, or waits on the table. An empty hand takes the cut goods, then the knife, then the fish left. Record fish and named fish are not laid here: clean those on the board."
    ]
+  },
+  {
+   "id": "kaleidoscope_fishing:fish_offal_soup",
+   "category": "dishes",
+   "kinds": [
+    "item"
+   ],
+   "stack": 64,
+   "icon": "textures/items/kfv_fish_offal_soup",
+   "food": {
+    "nutrition": 7,
+    "saturation": 0.6,
+    "returns": "minecraft:bowl"
+   },
+   "recipes": [
+    {
+     "method": "Stockpot",
+     "ingredients": [
+      "kaleidoscope_fishing:fish_offal",
+      "kaleidoscope_fishing:fish_offal",
+      "kaleidoscope_fishing:fish_roe",
+      "kaleidoscope_cookery:red_chili"
+     ],
+     "count": 1,
+     "time": 300,
+     "result": "kaleidoscope_fishing:fish_offal_soup"
+    }
+   ],
+   "mechanicsByLocale": {
+    "en_US": [
+     "Spicy soup of fish offal and roe: nothing of the fish goes to waste."
+    ],
+    "zh_TW": [
+     "魚雜和魚卵煮成的辣湯，一條魚什麼都不浪費。"
+    ],
+    "zh_CN": [
+     "鱼杂和鱼卵煮成的辣汤，一条鱼什么都不浪费。"
+    ]
+   },
+   "mechanics": [
+    "Spicy soup of fish offal and roe: nothing of the fish goes to waste."
+   ]
   }
  ],
  "names": {
@@ -10028,7 +10110,8 @@
    "kaleidoscope_fishing:peanut_dried_fish": "Peanuts and Small Dried Fish",
    "kaleidoscope_fishing:daikon_fishball_soup": "Daikon and Fish Ball Soup",
    "kaleidoscope_fishing:long_drying_rack": "Long Drying Rack",
-   "kaleidoscope_fishing:gutting_table": "Gutting Table"
+   "kaleidoscope_fishing:gutting_table": "Gutting Table",
+   "kaleidoscope_fishing:fish_offal_soup": "Fish Offal Soup"
   },
   "zh_TW": {
    "kaleidoscope_fishing:carp": "鯉魚",
@@ -10404,7 +10487,8 @@
    "kaleidoscope_fishing:peanut_dried_fish": "花生小魚乾",
    "kaleidoscope_fishing:daikon_fishball_soup": "白蘿蔔魚丸湯",
    "kaleidoscope_fishing:long_drying_rack": "長曬架",
-   "kaleidoscope_fishing:gutting_table": "殺魚台"
+   "kaleidoscope_fishing:gutting_table": "殺魚台",
+   "kaleidoscope_fishing:fish_offal_soup": "魚雜湯"
   },
   "zh_CN": {
    "kaleidoscope_fishing:carp": "鲤鱼",
@@ -10679,7 +10763,7 @@
    "minecraft:red_dye": "红色染料",
    "minecraft:red_wool": "红色羊毛",
    "minecraft:rotten_flesh": "腐肉",
-   "minecraft:slime_ball": "黏液球",
+   "minecraft:slime_ball": "粘液球",
    "minecraft:stick": "木棍",
    "minecraft:string": "线",
    "minecraft:sugar": "糖",
@@ -10780,7 +10864,8 @@
    "kaleidoscope_fishing:peanut_dried_fish": "花生小鱼干",
    "kaleidoscope_fishing:daikon_fishball_soup": "白萝卜鱼丸汤",
    "kaleidoscope_fishing:long_drying_rack": "长晒架",
-   "kaleidoscope_fishing:gutting_table": "杀鱼台"
+   "kaleidoscope_fishing:gutting_table": "杀鱼台",
+   "kaleidoscope_fishing:fish_offal_soup": "鱼杂汤"
   }
  },
  "text": {

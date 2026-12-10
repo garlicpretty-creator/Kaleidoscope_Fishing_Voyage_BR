@@ -611,7 +611,7 @@ ok(E.luckFactor(0) === 1 && Math.abs(E.luckFactor(3) - 1.45) < 1e-9 && Math.abs(
   const baits = [...new Set(D.CATCHES.flatMap(c => [...Object.keys(c.bait ?? {}), ...(c.req?.bait ? [c.req.bait] : [])]))].filter(id => !hasGlyph(id));
   ok(!baits.length, `glyphs: every bait the catches like has a glyph (missing: ${baits.join(', ') || 'none'})`);
   const dishes = D.RECIPE_HINTS.filter(h => !hasGlyph(h.id)).map(h => h.id);
-  ok(D.RECIPE_HINTS.length === 102 && !dishes.length, `glyphs: all ${D.RECIPE_HINTS.length} dishes have a glyph (missing: ${dishes.join(', ') || 'none'})`);
+  ok(D.RECIPE_HINTS.length === 103 && !dishes.length, `glyphs: all ${D.RECIPE_HINTS.length} dishes have a glyph (missing: ${dishes.join(', ') || 'none'})`);
   const ings = [...new Set(D.RECIPE_HINTS.flatMap(h => h.ingredients.map(i => i[0])))];
   const noIng = ings.filter(k => !hasGlyph(idOfKey(k)) || itemGlyph(k) === G['item.unknown']);
   ok(ings.length > 100 && !noIng.length, `glyphs: all ${ings.length} ingredients of the recipe hints have a glyph by their key (missing: ${noIng.join(', ') || 'none'})`);
@@ -778,6 +778,22 @@ ok(E.luckFactor(0) === 1 && Math.abs(E.luckFactor(3) - 1.45) < 1e-9 && Math.abs(
   const feeder = JSON.parse(readFileSync(join(BP, 'blocks', 'pond_feeder.json'), 'utf8'))['minecraft:block'];
   ok(JSON.stringify(feeder.description.states['kaleidoscope_fishing:feed']) === '[0,1,2,3]' && Object.keys(feeder.components['minecraft:geometry'].bone_visibility).join() === 'feed_low,feed,feed_more,roe'
     && [0, 1, 31, 32, 55, 56, 64].map(PD.troughStage).join() === '0,1,1,2,2,3,3', 'pond: the trough has four looks (block state feed 0-3, bones feed_low / feed / feed_more)');
+}
+
+// ---------- Fish Offal and Fish Scales: their uses (2026-12-10) ----------
+{
+  const rj = p => JSON.parse(readFileSync(join(BP, p), 'utf8'));
+  const item = k => rj(`items/${k}.json`)['minecraft:item'].components;
+  const fur = rj('recipes/furnace/fish_meal_from_offal.json')['minecraft:recipe_furnace'];
+  ok(fur.input === `${NS}fish_offal` && fur.output === `${NS}fish_meal` && fur.tags.includes('campfire'), 'fish offal: dried in a furnace, smoker or campfire it becomes Fish Meal');
+  const soup = G.KC_RECIPES.find(r => r.recipe.id === `${NS}stockpot/fish_offal_soup`);
+  ok(soup && soup.recipe.ingredients.filter(i => i === `${NS}fish_offal`).length === 2 && soup.recipe.result === `${NS}fish_offal_soup`, 'fish offal: two make Fish Offal Soup in the Stockpot');
+  const bone = rj('recipes/crafting/bone_meal_from_fish_scales.json')['minecraft:recipe_shapeless'];
+  const slime = rj('recipes/crafting/slime_ball_from_fish_scales.json')['minecraft:recipe_shapeless'];
+  ok(bone.ingredients.length === 3 && bone.result.item === 'minecraft:bone_meal' && slime.ingredients.length === 4 && slime.result.item === 'minecraft:slime_ball'
+    && [...bone.ingredients, ...slime.ingredients].every(i => i.item === `${NS}fish_scales`), 'fish scales: 3 make Bone Meal, 4 a Slimeball');
+  ok(item('fish_offal')['minecraft:compostable']?.composting_chance > 0 && item('fish_scales')['minecraft:compostable']?.composting_chance > 0, 'fish offal and fish scales go in a composter');
+  ok(G.RANCHING_FEEDS.some(f => f.item === `${NS}fish_scales` && f.kind === 'calcium' && f.needs === 'feed_1_1'), 'fish scales: a calcium feed for Ranching (feed_1_1)');
 }
 
 console.log(failed ? `\n${failed} script test(s) FAILED` : '\nall script tests passed');

@@ -880,6 +880,9 @@
     },
     "kfv_daikon_fishball_soup": {
       "textures": "textures/items/kfv_daikon_fishball_soup"
+    },
+    "kfv_fish_offal_soup": {
+      "textures": "textures/items/kfv_fish_offal_soup"
     }
   }
 }

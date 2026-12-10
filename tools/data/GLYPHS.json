@@ -409,6 +409,7 @@
     "kaleidoscope_harvest:cucumber": {"page": "food", "index": 168, "src": "tools/data/glyph_src/kaleidoscope_harvest/cucumber.png"},
     "kaleidoscope_harvest:sesame_oil": {"page": "food", "index": 169, "src": "tools/data/glyph_src/kaleidoscope_harvest/sesame_oil.png"},
     "kaleidoscope_harvest:peanut": {"page": "food", "index": 170, "src": "tools/data/glyph_src/kaleidoscope_harvest/peanut.png"},
-    "kaleidoscope_harvest:daikon_slices": {"page": "food", "index": 171, "src": "tools/data/glyph_src/kaleidoscope_harvest/daikon_slices.png"}
+    "kaleidoscope_harvest:daikon_slices": {"page": "food", "index": 171, "src": "tools/data/glyph_src/kaleidoscope_harvest/daikon_slices.png"},
+    "kaleidoscope_fishing:fish_offal_soup": {"page": "food", "index": 172, "src": "textures/items/kfv_fish_offal_soup"}
   }
 }
