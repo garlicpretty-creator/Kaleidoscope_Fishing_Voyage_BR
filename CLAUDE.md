@@ -9,8 +9,8 @@
   `python tools/build.py pack` refuses to pack when they disagree. Leave them all at 1.5.0.
 - Minecraft knows a pack by UUID and version, so a new build with the same 1.5.0 counts as already installed:
   release notes and README must keep telling players to delete the old Fishing Voyage packs before importing.
-- Every change players will notice gets an entry at the top of `CHANGELOG.md`, in Chinese and English, under
-  "1.5.0 — <date>".
+- `CHANGELOG.md` is one list, "1.4.0 → 1.5.0", in Chinese and English: add every change players will notice to
+  it (in its section, describing the add-on as it now is), not as a dated entry.
 - History: 1.6.0–1.8.1 were released, then (2026-12-10) the whole of it was renumbered 1.5.0.
 
 ## Working here
