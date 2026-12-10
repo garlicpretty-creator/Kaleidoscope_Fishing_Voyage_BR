@@ -9,6 +9,9 @@ An unofficial fishing and seafood add-on for the Bedrock Edition port of Kaleido
 
 **目前版本 / Latest：1.5.0** · [下載 / Download](../../releases/latest) · [更新公告 / Release notes](RELEASE_NOTES_v1.5.0.md)
 
+> **版本號重新編號**：目前的 1.5.0 包含原本 1.6.0–1.8.1 的全部內容。版本號比 1.6–1.8 小，也和 2026-11-17 的 1.5.0 測試版相同，**升級前請先刪掉所有舊的漁歌再匯入**，否則 Minecraft 會當成已安裝而不更新。
+> **Version renumbered**: 1.5.0 now contains everything from 1.6.0–1.8.1. Remove every older Fishing Voyage pack before importing it, or Minecraft keeps the old one.
+
 > **需要 / Requires:** 森羅物語：廚房（Kaleidoscope Cookery，基岩版移植，作者 Loyallay）1.6.1 以上。
 > 本附屬包不修改森羅物語的任何檔案，只透過它公開的 Script Event API 註冊配方和手帳頁面。
 
