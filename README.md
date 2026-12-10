@@ -7,7 +7,7 @@
 森羅物語：廚房（基岩版移植）的非官方釣魚與海鮮附屬包。
 An unofficial fishing and seafood add-on for the Bedrock Edition port of Kaleidoscope Cookery.
 
-**目前版本 / Latest：1.5.0** · [下載 / Download](../../releases/latest) · [更新公告 / Release notes](RELEASE_NOTES_v1.5.0.md)
+**目前版本 / Latest：1.5.0** · [下載 / Download](../../releases/latest) · [更新紀錄 / Changelog](CHANGELOG.md) · [1.5.0 更新公告 / Release notes](RELEASE_NOTES_v1.5.0.md)
 
 > **版本號說明**：漁歌固定使用 **1.5.0**，之後的更新都合併在 1.5.0 裡，不再升版號。現在的 1.5.0 包含以前發布過的 1.6.0～1.8.1 全部內容。Minecraft 會把同版號的包當成已安裝，**每次更新都要先刪掉舊的漁歌再匯入**。
 > **Version**: Fishing Voyage stays at **1.5.0**; every update is merged into it (it already holds everything once released as 1.6.0–1.8.1). Minecraft treats a pack with the same version as installed, so **remove the old Fishing Voyage before importing each update**.
