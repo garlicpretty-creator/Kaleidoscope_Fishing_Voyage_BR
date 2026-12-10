@@ -27,7 +27,8 @@ An unofficial fishing and seafood add-on for the Bedrock Edition port of Kaleido
   - 魚雜可以烘成魚粉、煮魚雜湯；魚鱗可以做骨粉、史萊姆球；兩者都能堆肥。
 - **料理與宴席**：湯、粥、飯、麵、清蒸、煎烤、炸物、壽司，共 103 道料理登錄在森羅廚房的鍋具與圖鑑（其中 7 道要裝森羅物語：豐收）；另有鮪魚大體、生魚片船、龍鯉石板燒等 16 種可放置的宴席。
 - **養殖**：自己挖的魚池（餵食、成長、繁殖，用撈網撈起要的那一條）、會長大的牡蠣床與紫菜礁。
-- **裝飾**：魚缸、熔岩魚缸、可換缸底的大魚缸、潮汐鐘、漁燈、錨、漁獲木箱、玻璃浮球、漁網牆飾、魚乾串、魚拓等；海岸與河岸會自然生成碼頭。
+- **裝飾**：魚缸、熔岩魚缸、可換缸底的大魚缸、潮汐鐘、漁燈、錨、漁獲木箱、玻璃浮球、漁網牆飾、魚乾串、魚拓等。
+- **自然生成**：海灘有碼頭、漁屋、牡蠣床與紫菜礁，河邊與紅樹林沼澤有漁屋，末地外圍（離中心 1000 格以外）有一座小泉。碼頭最稀少。
 - **生物**：鸕鶿（可馴服，會潛水幫你抓魚）、鷺鷥、海鷗、漁販（每天加倍收購兩種魚，還會下訂單，交魚時翻木牌、點頭）。魚骨可以馴狼，漁歌的魚可以馴貓。
 - **無字的漁港**：除了收線小遊戲和手帳，畫面上不顯示文字。拒絕操作分成缺東西、還沒好、滿了、這裡不行四種聲音與粒子；物品說明只留符號（尺寸 ◆、紀錄 ★、養殖 ✿）。碼頭、海灘、小船、漁燈都有自己的環境音，工作站有閒置動畫。
 - **漁歌手帳**：依水域分頁的圖鑑、食譜、潮汐與天象；設定頁可調收線小遊戲，管理員可以關掉工作站的閒置動畫。
@@ -41,7 +42,8 @@ An unofficial fishing and seafood add-on for the Bedrock Edition port of Kaleido
 - **Processing**: the fish cleaning board (fish, shrimp, crab, jellyfish and squid, each cut shown; crouch with a knife to clean a whole fish and the next ones), the gutting table (cleans a stack on its own), drying rack and long drying rack, bamboo tray, fish sauce jar, wooden tub and salt pan; traps and racks empty into a chest. Fish offal dries into fish meal and makes a soup; fish scales make bone meal and slimeballs.
 - **Dishes and feasts**: 103 dishes registered with Cookery's stations and guidebook (7 of them need Kaleidoscope Harvest), and 16 placeable feasts.
 - **Farming**: fish ponds (feeding, growth, breeding, a hand net to pick a fish), growing oyster beds and laver rocks.
-- **Decor**: fish tanks, lava tank, large tanks with three bottoms, tide clocks, lanterns, anchor, catch crate, glass floats, net walls, fish prints and more; piers generate on coasts and river banks.
+- **Decor**: fish tanks, lava tank, large tanks with three bottoms, tide clocks, lanterns, anchor, catch crate, glass floats, net walls, fish prints and more.
+- **World generation**: beaches get piers, fishing huts, oyster beds and laver rocks; rivers and mangrove swamps get fishing huts; the outer End (beyond 1000 blocks from the centre) gets a small spring. Piers are the rarest.
 - **Mobs**: cormorant (tameable, dives and fishes for you), heron, seagull and the fish merchant (pays double for two fish each day, places orders).
 - **A harbour without text**: apart from the reeling minigame and the journal nothing on screen is text; refusals have four sounds, item lore keeps only symbols; ambient harbour sounds and idle station animations.
 - **Angler's journal**: catch log by water, recipes, tides and the night sky, settings.
